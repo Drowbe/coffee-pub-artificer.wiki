@@ -1,12 +1,12 @@
 ### Getting started
 - [Home](Home)
-- [Using Artificer](userguide-artificer)
+
+### User guides
+- [Getting started](userguide-getting-started)
 
 ### Architecture
 - [Artificer](architecture-artificer)
 - [Gathering](architecture-gathering)
-- [Skills](architecture-skills)
+- [Overview](architecture-overview)
 - [Recipe journal cover](architecture-recipe-journal-cover)
-
-### Elsewhere
-- [Blacksmith wiki](https://github.com/Drowbe/coffee-pub-blacksmith/wiki)
+- [Skills](architecture-skills)
