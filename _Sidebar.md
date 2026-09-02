@@ -2,11 +2,17 @@
 - [Home](Home)
 
 ### User guides
+- [Authoring content](userguide-authoring-content)
+- [Crafting](userguide-crafting)
+- [userguide-gathering](userguide-gathering)
 - [Getting started](userguide-getting-started)
+- [Recipes](userguide-recipes)
+- [Settings](userguide-settings)
+- [userguide-skills](userguide-skills)
 
 ### Architecture
 - [Artificer](architecture-artificer)
-- [Gathering](architecture-gathering)
+- [architecture-gathering](architecture-gathering)
 - [Overview](architecture-overview)
 - [Recipe journal cover](architecture-recipe-journal-cover)
-- [Skills](architecture-skills)
+- [architecture-skills](architecture-skills)
